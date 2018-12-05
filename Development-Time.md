@@ -1,1 +1,1 @@
-- ( hrs) Tuesday, December 4th - 7:30 PM to
+- (2.75 hrs) Tuesday, December 4th - 7:30 PM to 9:45 PM - Header (with dropdowns)
