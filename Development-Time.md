@@ -1,1 +1,4 @@
 - (2.75 hrs) Tuesday, December 4th - 7:30 PM to 9:45 PM - Header (with dropdowns)
+- (0.25 hrs) Thursday, December 6th - 7:35 PM to 7:50 PM - Footer
+- (1.00 hrs) Thursday, December 6th - 7:50 PM to 8:50 PM - Index page
+- (X hrs) Thursday, December 6th - 8:50 PM to ?:?? PM - About page
