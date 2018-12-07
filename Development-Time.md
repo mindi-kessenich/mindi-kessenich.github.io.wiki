@@ -3,3 +3,4 @@
 - (1.00 hrs) Thursday, December 6th - 7:50 PM to 8:50 PM - Index page
 - (0.75 hrs) Thursday, December 6th - 8:50 PM to 9:35 PM - About page
 - (0.50 hrs) Thursday, December 6th - 9:35 PM to 10:05 PM - Work With Me page
+- (0.25 hrs) Thursday, December 6th - 10:05 PM to 10:20 PM - Navbar tweaks
