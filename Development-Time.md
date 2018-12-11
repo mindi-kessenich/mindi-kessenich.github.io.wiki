@@ -4,3 +4,4 @@
 - (0.75 hrs) Thursday, December 6th - 8:50 PM to 9:35 PM - About page
 - (0.50 hrs) Thursday, December 6th - 9:35 PM to 10:05 PM - Work With Me page
 - (0.25 hrs) Thursday, December 6th - 10:05 PM to 10:20 PM - Navbar tweaks
+- (0.50 hrs) Monday, December 10th - 6:20 PM to 6:50 PM - Contact Modal
