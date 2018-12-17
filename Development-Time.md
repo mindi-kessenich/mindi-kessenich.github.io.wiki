@@ -7,5 +7,6 @@
 - (0.50 hrs) Monday, December 10th - 6:20 PM to 6:50 PM - Contact Modal
 - (1.50 hrs) Tuesday, December 11th - 7:20 PM to 8:50 PM - Design Review Updates
 - (2.00 hrs) Wednesday, December 12th - 8:20 PM to 10:20 PM - Contact Page
+- (X.XX hrs) Sunday, December 16th - 8:25 PM to ?:?? PM - Blog template
 
 __Total: 9.50 hours__
