@@ -8,6 +8,7 @@
 - (1.50 hrs) Tuesday, December 11th - 7:20 PM to 8:50 PM - Design Review Updates
 - (2.00 hrs) Wednesday, December 12th - 8:20 PM to 10:20 PM - Contact Page
 - (4.00 hrs) Sunday, December 16th - 8:25 PM to 12:25 PM - Blog index, template
-- (1.00 hrs) Monday, December 17th - 8:15 PM to 9:15 AM - Category pages, blog post formatting
+- (1.00 hrs) Monday, December 17th - 8:15 PM to 9:15 PM - Category pages, blog post formatting
+- (X.XX hrs) Tuesday, December 18th - 6:45 PM to ?:?? PM - Feed, SEO, copy tweaks
 
 __Total: 14.50 hours__
