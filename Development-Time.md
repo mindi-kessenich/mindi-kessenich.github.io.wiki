@@ -10,5 +10,6 @@
 - (4.00 hrs) Sunday, December 16th - 8:25 PM to 12:25 PM - Blog index, template
 - (1.00 hrs) Monday, December 17th - 8:15 PM to 9:15 PM - Category pages, blog post formatting
 - (0.50 hrs) Tuesday, December 18th - 6:45 PM to 7:15 PM - Feed, SEO, copy tweaks
+- (1.00 hrs) Tuesday, December 18th - 7:50 PM to 8:50 PM - Mobile optimization
 
-__Total: 15.00 hours__
+__Total: 16.00 hours__
