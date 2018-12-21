@@ -14,4 +14,4 @@
 - (1.25 hrs) Thursday, December 20th - 7:15 PM to 8:30 PM - Social links
 - (1.00 hrs) Friday, December 21st - 1:45 PM to 2:45 PM - Final Tweaks, Launch
 
-__Total: 16.25 hours__
+__Total: 17.25 hours__
